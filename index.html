@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>ATLAS - BTC/USD Kraken Scene Desk</title><link rel='stylesheet' href='style.css'></head><body>
+<header><div class='logo'>ATLAS · <b>BTC/USD</b></div><div id='px'>—</div><div id='chg' class='chip'>—</div><div id='mode' class='chip'>…</div><div class='sp'></div><div id='scn' class='chip'>—</div>
+<button id='th'>🎨</button><button id='vo'>🔈</button><button id='wl'>☀</button><button id='hp'>?</button></header>
+<main><div class='stack'><div class='card c-map'><canvas id='map'></canvas></div><div class='card c-rb'><canvas id='rb'></canvas></div></div>
+<div class='side'><div class='card c-cp'><canvas id='cp'></canvas></div><div class='card sc' id='sc'></div>
+<div class='card pad c-risk'><div class='g2'><div><label>Equity $</label><input id='eq' value='5000'></div><div><label>Risk %</label><input id='rk' value='1'></div><div><label>Entry</label><input id='en'></div><div><label>Stop</label><input id='sl'></div><div><label>Leverage</label><input id='lv' value='5'></div><div><label>Side</label><select id='sd'><option>long</option><option>short</option></select></div></div>
+<div id='rsk' style='margin-top:8px'></div><div id='sigs' style='margin-top:8px'></div>
+<details><summary>📲 Telegram alerts</summary><div class='small' style='margin:6px 0'>Token and chat ID stay in this browser and go only to Telegram. Use a bot made just for this.</div>
+<div class='g2'><div><label>Bot token</label><input id='tgt' type='password'></div><div><label>Chat ID</label><input id='tgc'></div></div>
+<div style='margin-top:6px;display:flex;gap:6px;align-items:center'><button id='tgs'>Save</button><button id='tgx'>Test</button><span id='tgm' class='small'></span></div></details>
+<details id='help'><summary>How to read this</summary><div class='small' style='line-height:1.6;margin-top:6px'>🎨 theme · 🔈 voice · ☀ keep screen on.<br>Tap the map to add a manual zone; tap it again to remove it.<br>Left bars = trades (green buys / red sells). Right bars = resting book.<br>Fuel = tape delta (last 15m and 5m, live only) plus book imbalance within 0.5%.<br>Dim ribbon bars = estimated history, not real delta.<br>Book walls only show where the book reaches.</div></details></div></div></main>
+<script src='core.js'></script><script src='ui.js'></script><script src='feeds.js'></script></body></html>
